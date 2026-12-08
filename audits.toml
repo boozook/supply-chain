@@ -18390,7 +18390,7 @@ aggregated-from = [
 criteria = "safe-to-deploy"
 user-id = 189
 start = "2019-03-28"
-end = "2024-05-03"
+end = "2027-11-28"
 aggregated-from = [
     "https://raw.githubusercontent.com/mozilla-firefox/firefox/main/supply-chain/audits.toml",
     "https://raw.githubusercontent.com/mozilla/supply-chain/main/audits.toml",
@@ -20002,16 +20002,6 @@ aggregated-from = [
 criteria = "safe-to-deploy"
 user-id = 3618
 start = "2019-02-28"
-end = "2026-04-30"
-aggregated-from = [
-    "https://raw.githubusercontent.com/mozilla-firefox/firefox/main/supply-chain/audits.toml",
-    "https://raw.githubusercontent.com/mozilla/supply-chain/main/audits.toml",
-]
-
-[[trusted.serde_json]]
-criteria = "safe-to-deploy"
-user-id = 3618
-start = "2019-02-28"
 end = "2026-06-02"
 aggregated-from = [
     "https://raw.githubusercontent.com/mozilla/cargo-vet/main/supply-chain/audits.toml",
@@ -20025,6 +20015,16 @@ start = "2019-02-28"
 end = "2026-06-18"
 aggregated-from = [
     "https://raw.githubusercontent.com/mozilla/glean/main/supply-chain/audits.toml",
+    "https://raw.githubusercontent.com/mozilla/supply-chain/main/audits.toml",
+]
+
+[[trusted.serde_json]]
+criteria = "safe-to-deploy"
+user-id = 3618
+start = "2019-02-28"
+end = "2027-12-07"
+aggregated-from = [
+    "https://raw.githubusercontent.com/mozilla-firefox/firefox/main/supply-chain/audits.toml",
     "https://raw.githubusercontent.com/mozilla/supply-chain/main/audits.toml",
 ]
 
