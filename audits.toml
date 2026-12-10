@@ -3451,6 +3451,16 @@ aggregated-from = [
     "https://raw.githubusercontent.com/mozilla/supply-chain/main/audits.toml",
 ]
 
+[[audits.cargo_metadata]]
+who = "Felix Gohla <felix@felixgohla.de>"
+criteria = "safe-to-deploy"
+delta = "0.20.0 -> 0.21.0"
+notes = "The change primarily contains simple type changes, formatting changes and an unused unstable feature."
+aggregated-from = [
+    "https://raw.githubusercontent.com/mozilla/cargo-vet/main/supply-chain/audits.toml",
+    "https://raw.githubusercontent.com/mozilla/supply-chain/main/audits.toml",
+]
+
 [[audits.case]]
 who = "Johan Andersson <opensource@embark-studios.com>"
 criteria = "safe-to-deploy"
@@ -18515,6 +18525,16 @@ criteria = "safe-to-deploy"
 user-id = 6741
 start = "2021-01-11"
 end = "2027-02-06"
+aggregated-from = [
+    "https://raw.githubusercontent.com/mozilla-firefox/firefox/main/supply-chain/audits.toml",
+    "https://raw.githubusercontent.com/mozilla/supply-chain/main/audits.toml",
+]
+
+[[trusted.canonical_json]]
+criteria = "safe-to-deploy"
+user-id = 97694
+start = "2020-08-17"
+end = "2027-12-08"
 aggregated-from = [
     "https://raw.githubusercontent.com/mozilla-firefox/firefox/main/supply-chain/audits.toml",
     "https://raw.githubusercontent.com/mozilla/supply-chain/main/audits.toml",
